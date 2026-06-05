@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Student Registration Form</h1>
+    <form>
+        <label> Roll No. :<span class="required">*</span></label>
+        <input type="text" required><br><br>
+
+        <label> Student Name :<span class="required">*</span></label>
+        <input type="text" required><br><br>
+
+        <label> Father's Name :<span class="required">*</span></label>
+        <input type="text" required><br><br>
+
+        <label> Surname :<span class="required">*</span></label>
+        <input type="text" required><br><br>
+
+        <label> Date Of Birth :<span class="required">*</span></label>
+        <input type="date" required><br><br>
+
+        <label> Mobile No. :<span class="required">*</span></label>
+        <input type="tel" required><br><br>
+
+        <label> Email :</label>
+        <input type="email" placeholder="Optional"><br><br>
+
+        <label> Password :<span class="required">*</span></label>
+        <input type="password" required><br><br>
+
+        <label> Gender :<span class="required">*</span></label>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br><br>
+
+        <label> Department :</label>
+        <input type="checkbox" id="cs" name="department" value="cs">
+        <label for="cs">CSE</label>
+        <input type="checkbox" id="it" name="department" value="it">
+        <label for="it">IT</label>
+        <input type="checkbox" id="ece" name="department" value="ece">
+        <label for="ece">ECE</label>
+        <input type="checkbox" id="civil" name="department" value="civil">
+        <label for="civil">CIVIL</label><br><br>
+
+        <label> Course :<span class="required">*</span></label>
+        <select name="course" required>
+            <option value="">Select Course</option>
+            <option value="btech">B.Tech</option>
+            <option value="mtech">M.Tech</option>
+            <option value="mba">MBA</option>
+            <option value="bba">BBA</option>
+        </select><br><br>
+
+        <label> Student Photo :<span class="required">*</span></label>
+        <input type="file" required name="photo"><br><br>
+
+        <label> City :<span class="required">*</span></label>
+        <input type="text" required name="city"><br><br>
+
+        <label> Address :<span class="required">*</span></label><br>
+        <textarea cols="30" required name="address"></textarea><br><br>
+
+        <button type="submit">Register</button>
+
+    </form>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Registered Successfully!</h2>
+            <p>Your registration has been completed.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

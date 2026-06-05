@@ -1,0 +1,67 @@
+body {
+
+background-color: bisque;
+}
+
+h1 {
+    text-align: center;
+}
+
+form {
+    margin: 1% auto;
+    align-items: center;
+
+}
+
+/* Modal Styles */
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4); /* Semi-transparent background */
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 10% auto;
+    padding: 30px;
+    border: 1px solid #888;
+    border-radius: 8px;
+    width: 400px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+}
+
+.modal-content h2 {
+    color: #27ae60;
+    margin-bottom: 15px;
+}
+
+.modal-content p {
+    color: #333;
+    font-size: 16px;
+}
+
+/* Required Field Star */
+.required {
+    color: red;
+    font-weight: bold;
+    margin-left: 2px;
+}
